@@ -224,28 +224,6 @@
 
 </div>
 
-<pre>
-<b>Pragna Technologies, Seattle, WA (Offshore)</b>                         <b>May 2013 – Apr 2015</b>
-
-<b>Technical Recruiter — US Staffing</b>
-</pre>
-
-<div align="left">
-
-• Started career as a Technical Recruiter supporting U.S. IT staffing for Contract and Contract-to-Hire (C2H) positions, developing a strong foundation in full-cycle recruitment and candidate delivery.
-
-• Collaborated with account managers to understand client requirements, prioritize open positions, define candidate profiles, and deliver qualified professionals within project timelines and hiring objectives.
-
-• Performed requirement analysis, candidate sourcing, resume screening, technical pre-screening, interview coordination, candidate engagement, and follow-up activities to support successful hiring outcomes.
-
-• Successfully sourced, screened, and placed candidates for Contract and Contract-to-Hire opportunities while developing expertise in W2, C2C, U.S. staffing practices, work authorization, and recruitment compliance.
-
-• Maintained accurate candidate records, recruitment documentation, activity updates, and talent pipelines within the ATS, supporting efficient workflow management, reporting accuracy, and timely recruitment delivery.
-
-• Built a strong foundation in U.S. recruitment processes, sourcing methodologies, staffing terminology, compliance standards, client relationship management, and recruitment best practices, establishing the capabilities required to progress into increasingly complex technical recruiting responsibilities.
-
-</div>
-
 ---
 
 <div align="center">
